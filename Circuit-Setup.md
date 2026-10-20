@@ -1,0 +1,1 @@
+Arduino, HC-SR04, and buzzer wiring
